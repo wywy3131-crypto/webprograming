@@ -140,7 +140,7 @@ table{
 <p></p>
 
 <div class="header">
-  <a href="main.html" style="font-size:60px"><img src="쿸저장공간.png" width="200px" height="70px"></a>
+  <a href="index.html" style="font-size:60px"><img src="쿸저장공간.png" width="200px" height="70px"></a>
 </div>
 
 <div class="section"></div>
@@ -163,7 +163,7 @@ table{
       <p style="margin: 0;"><a href="#" id="cal">×</a><a href="#" id="cal">0</a><a href="#" id="cal">÷</a><a href="#" id="cal">=</a></p>
     </div>
     <label for="gsearch"><br>재료 검색</label>
-    <input type="search" id="gsearch" name="gsearch" onkeyup="myFunction()">
+    <input type="search" id="gsearch" name="gsearch" onkeyup="myfunction()">
     <input type="submit" value="검색">
   </div>
   <div class="column middle" style="background-color:#bbb;">
@@ -180,7 +180,7 @@ table{
 </div>
 
 <script>
-function myFunction() {
+function myfunction() {
     var input, filter, ul, li, a, i, txtValue;
     input = document.getElementById("gsearch");
     filter = input.value.toUpperCase();

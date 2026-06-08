@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 1px;
+  text-align: center;
+  font-size: 20px;
+}
+/* Style the section */
+.section {
+  background-color: goldenrod;
+  padding: 1px;
+  text-align: center;
+  font-size: 15px;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the side navigation */
+.article {
+  height: 400px;
+  width: 100px;
+  position: fixed;
+  z-index: 1;
+  top: 130px;
+  left:10px;
+  background-color:skyblue;
+  overflow-x: hidden;
+  margin: 10;
+  padding:1b0px;
+  border-radius:15px;
+  border: 2px solid black;
+  text-align: center;
+  font:italic 900 15px serif;
+
+}
+
+.aside {
+  height: 300px;
+  width: 100px;
+  position: absolute;
+  z-index: 1;
+  top: 1000px;
+  right:10px;
+  background-color:aqua;
+  overflow-x: hidden;
+  margin: 10;
+  border-radius:15px;
+  font-size: 15px;
+  border: 2px solid black;
+  text-align: center;
+  font:italic 900 15px serif;
+}
+
+
+/* Change color on hover */
+.sidenav a:hover {
+  background-color: blue;
+  color: black;
+}
+
+/* Style the content */
+.content {
+  margin-left: 100px;
+  padding-left: 20px;
+  height:1200px;
+  text-align:left
+}
+
+.footer {
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
+}
+a {
+  text-decoration: none;
+}
+a:link {
+  color: black;
+}
+
+/* visited link */
+a:visited {
+  color: black;
+}
+
+/* mouse over link */
+a:hover {
+  color: #bf0000;
+}
+
+/* selected link */
+a:active {
+  color: orangered;
+}
+table{
+  background-color: goldenrod;
+}
+
+</style>
+</head>
+<body>
+<div class="header">
+  <a href="index.html" style="font-size:60px"><img src="쿸저장공간.png" width="200px" height="70px"></a>
+</div>
+
+<div class="section"></div>
+    <table style="width:100%;">
+      <tr>
+        <th><a href="요리정보.html">요리정보관리</a></th>
+        <th><a href="검색시스템.html">검색 시스템</a></th>
+        <th><a href="계산기.html">재료계산시스템</a></th>
+      </tr>
+    </table>
+</div>
+
+
+<div class="article">
+  <pre>오늘의 
+추천음식</pre>
+</div>  
+
+<div class="aside">
+    <pre>가장 오래
+안 먹은 
+음식레시피</pre>
+</div>
+
+<div class="content">
+  <h2>이 사이트는 요리레시피를 저장해두는 사이트로 <img src="큨.png" width="600px" height="600px" style="float:right"></img></h2>
+  <hr>
+  <p>     21세기 여러 미디어들로 인해 많은 정보들이 흘러 쏟아지고 있는<br> 이 정보화 시대에 유튜브, 인스타 같은 미디어에서 알려주는 
+    여러 <br> 꿀팁들 중 하나인 여러 다양한 음식 요리 방법들을 한 번에 모아 <br> 저장해서 요리 안에 들어가는 재료들을 검색하기만 해도 해당 요리를<br> 찾을 수 있게 하여, 
+    저장하지 않으면 지나고 나서 찾을 수 없고, <br> 저장하더라도 찾기 어려운 음식 요리에 대한 방법들을<br> 잘 활용하기 위한 목적으로 만들어졌다.</p>
+</div>
+
+<div class="footer">
+  <p>Footer</p>
+</div>
+
+</body>
+</html>
