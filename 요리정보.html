@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */  
+.header {
+  background-color: #ffffff;
+  padding: 1px;
+  text-align: center;
+  font-size: 20px;
+}
+/* Style the section */
+.section {
+  background-color: goldenrod;
+  padding: 1px;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Create three unequal columns that floats next to each other */
+.column {
+  float: left;
+  padding: 10px;
+  height: 1300px; /* Should be removed. Only for demonstration */
+}
+
+/* Left and right column */
+.column.side {
+  width: 15%;
+}
+
+/* Middle column */
+.column.middle {
+  width: 70%;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.aside {
+  height: 300px;
+  width: 100px;
+  position: absolute;
+  z-index: 1;
+  top: 1000px;
+  right:10px;
+  background-color:aqua;
+  overflow-x: hidden;
+  margin: 10;
+  border-radius:15px;
+  font-size: 15px;
+  border: 2px solid black;
+  text-align: center;
+  font:italic 900 15px serif;
+}
+
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .column.side, .column.middle {
+    width: 100%;
+  }
+}
+a {
+  text-decoration: none;
+}
+a:link {
+  color: black;
+}
+
+/* visited link */
+a:visited {
+  color: black;
+}
+
+/* mouse over link */
+a:hover {
+  color: #bf0000;
+}
+
+/* selected link */
+a:active {
+  color: orangered;
+}
+table{
+  background-color: goldenrod;
+}
+a.recipe{
+  border-style: solid;
+  border-width: 3px;
+  font-size: 18pt;
+  left:30px;
+}
+</style>
+</head>
+<body>
+
+<h2></h2>
+<p></p>
+<p></p>
+
+<div class="header">
+  <a href="main.html" style="font-size:60px"><img src="쿸저장공간.png" width="200px" height="70px"></a>
+</div>
+
+<div class="section"></div>
+    <table style="width:100%;">
+      <tr>
+        <th><a href="요리정보.html">요리정보관리</a></th>
+        <th><a href="검색시스템.html">검색 시스템</a></th>
+        <th><a href="계산기.html">재료계산시스템</a></th>
+      </tr>
+    </table>
+</div>
+
+<script>
+function openwrite() {
+    window.open(
+        "요리저장.html"
+    );
+}
+
+function addpost(titles, contents) {
+    let board = document.getElementById("board");
+
+    board.innerHTML += `
+        <div style="border:1px solid black; margin:10px; padding:10px;">
+            <h3>${titles}</h3>
+            <p>${contents}</p>
+        </div>
+    `;
+}
+</script>
+
+<div class="row">
+  <div class="column side" style="background-color:#aaa;">
+    <a class="recipe" href="요리저장.html" >(+) 레시피 추가</a>
+  </div>
+  <div class="column middle" style="background-color:#bbb;">
+
+  </div>
+  <div class="column side" style="background-color:#ccc;">Column</div>
+</div>
+
+<div id="board"></div>
+
+<div class="aside">
+    <pre>가장 오래
+안 먹은 
+음식레시피</pre>
+</div>
+
+</body>
+</html>
+
+
